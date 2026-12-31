@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goodbye 2026 | Welcome 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="scrollProgress"></div>
+
+    <div class="stars"></div>
+
+    <nav class="navbar">
+        <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#memories">Memories</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#wish">Wishes</a>
+</div>
+        <div class="logo">✦ TIME PORTAL</div>
+        <div class="nav-year">2026 → 2027</div>
+
+
+<button class="music-btn" onclick="playMusic()">🎵Play Music</button>
+
+    <main>
+       <section class="hero" id="home"></section>
+
+            <p class="small-heading">✧ A JOURNEY THROUGH TIME ✧</p>
+
+            <h1>GOODBYE <span>2026</span></h1>
+
+            <p class="subtitle">
+                Every ending creates a new beginning.
+            </p>
+
+            <div class="portal">
+                <div class="portal-inner">
+                    <span>2027</span>
+                    <small>NEW BEGINNING</small>
+                </div>
+            </div>
+
+            <h2>WELCOME TO <span>2027</span></h2>
+
+            <p class="description">
+                Leave the past behind. Embrace the future.
+                Your next chapter starts now.
+            </p>
+
+            <div class="countdown">
+                <div><strong id="days">00</strong><small>Days</small></div>
+                <div><strong id="hours">00</strong><small>Hours</small></div>
+                <div><strong id="minutes">00</strong><small>Minutes</small></div>
+                <div><strong id="seconds">00</strong><small>Seconds</small></div>
+            </div>
+
+            <button class="enter-btn" onclick="enterPortal()">
+                ENTER THE NEW YEAR ✨
+            </button>
+
+        </section>
+
+ <section id="welcome2027" class="welcome-2027" hidden>
+    <img src="images/wecome 2027.jpg"
+         alt="Welcome 2027">
+</section>
+        <section class="memory-section" id="memories">
+            <p class="small-heading">YOUR JOURNEY</p>
+            <h2>2026 <span>MEMORY WALL</span></h2>
+            <p>One year. Countless memories. What will you remember?</p>
+
+            <textarea id="memory" placeholder="Write one special memory from 2026..."></textarea>
+            <button class="secondary-btn" onclick="saveMemory()">Save My Memory</button>
+            <p id="memory-result"></p>
+        </section>
+
+        <section class="wish-section">
+            <p class="small-heading">A MESSAGE FOR YOU</p>
+            <h2>Your 2027 <span>Inspiration</span></h2>
+            <div class="wish-card">
+                <p id="wish">Your new chapter is waiting. Make it amazing!</p>
+                <button class="secondary-btn" onclick="newWish()">Get Another Message ✨</button>
+            </div>
+        </section>
+
+        <section class="card-section">
+            <p class="small-heading">SHARE THE HAPPINESS</p>
+
+<!-- 2026 MEMORY GALLERY -->
+
+<section class="gallery-section" id="gallery">
+
+    <p class="small-heading">LOOKING BACK</p>
+
+    <h2>Our Beautiful <span>2026 Memories</span></h2>
+
+    <p class="gallery-subtitle">
+        Every moment becomes a beautiful memory ✨
+    </p>
+
+    <div class="memory-gallery">
+
+        <div class="memory-photo">
+            <img src="images/memory1.jpg" alt="Memory 1">
+            <h3>Beautiful Moments ✨</h3>
+        </div>
+
+        <div class="memory-photo">
+            <img src="images/memory2.jpg" alt="Memory 2">
+            <h3>Little Happiness 💜</h3>
+        </div>
+
+        <div class="memory-photo">
+            <img src="images/memory3.jpg" alt="Memory 3">
+            <h3>Unforgettable Days 🌟</h3>
+        </div>
+
+        <div class="memory-photo">
+            <img src="images/memory4.jpg" alt="Memory 4">
+            <h3>New Experiences 🚀</h3>
+        </div>
+
+        <div class="memory-photo">
+            <img src="images/memory5.jpg" alt="Memory 5">
+            <h3>Special Memories 💫</h3>
+        </div>
+
+        <div class="memory-photo">
+            <img src="images/memory6.jpg" alt="Memory 6">
+            <h3>Good Times ❤️</h3>
+        </div>
+
+    </div>
+
+</section>
+
+            <h2>Create Your <span>2027 Card</span></h2>
+
+            <input type="text" id="personName" placeholder="Enter your name">
+
+            <div class="greeting-card" id="greetingCard">
+                <p>✨ A NEW CHAPTER BEGINS ✨</p>
+                <h2>HAPPY NEW YEAR</h2>
+                <h1>2027</h1>
+                <p id="cardName">Wishing you a wonderful year!</p>
+                <p class="card-footer">DREAM • CREATE • SHINE</p>
+            </div>
+
+            <button class="secondary-btn" onclick="makeCard()">Create My Card</button>
+            <button class="secondary-btn" onclick="shareCard()">Share My Card</button>
+
+<button onclick="downloadCard()" class="main-btn">
+    📥 Download My Card
+</button>
+
+        </section>
+    </main>
+
+    <footer>
+        <h2>GOODBYE 2026. HELLO 2027. 💜</h2>
+        <p>Made with creativity & technology.</p>
+        <p>© 2027 | THE TIME PORTAL</p>
+    </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="script.js"></script>
+    <script src="script.js"></script>
+
+<!-- BACK TO TOP BUTTON -->
+
+<button id="backToTop" onclick="scrollToTop()">
+    ↑
+</button>
+
+<!-- PROFESSIONAL FOOTER -->
+
+<footer class="main-footer">
+
+    <h2>✦ TIME PORTAL ✦</h2>
+
+    <p class="footer-year">GOODBYE 2026 | WELCOME 2027</p>
+
+    <p class="footer-message">
+        New Year, New Dreams, New Beginnings! ✨
+    </p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#memories">Memories</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#wish">Wishes</a>
+    </div>
+
+    <div class="footer-line"></div>
+
+    <p class="copyright">
+        © 2027 TIME PORTAL. All Rights Reserved.
+    </p>
+
+    <p class="footer-love">
+        Made with 💜 and Creativity
+    </p>
+
+</footer>
+
+<button id="shareWebsite" onclick="shareWebsite()">
+    📲 SHARE WEBSITE
+</button>
+
+
+</body>
+</html>
